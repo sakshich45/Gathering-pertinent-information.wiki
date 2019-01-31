@@ -15,10 +15,22 @@ One of the first recorded designs of a humanoid robot was made by Leonardo da Vi
 
 1.Spot welding robot: A spot- welding robot has to carry the welding gun which consists of electrodes, cables required to conduct the high electricity and sometimes water cooling system for the electrodes. The repeat-ability is much higher than that of a human welder. Hence, a robotic welding is preferred over manual one for uniformity of the product at hand. The operation of robotized is very fast. The first robot was installed in 1969 for welding of car bodies which proved to be very profitable. A human operator might miss a weld or make it in an incorrect location. With robot the work is consistent and all weld re placed in right location. [5]
 
+![](https://autobotsystems.com/images/products/WELDING/Spot-Welding.jpg)
+
+figure(1)
+
 2.KUKA KR C4: Heat, Dust, aggressive fluids when the going gets tough for human workers, hough KUKA robot get going with outstanding performance in continuous operation. They are available as floor, ceiling, and self-mounted robots and for payloads fro m 6 to 1,300 kg.[6]
 
+![](https://www.kuka.com/-/media/kuka-corporate/images/industries/metal/foundry/application_foundry_industrie.jpg?w=1400&hash=D3B0E9ED7283EDF85BD6C5B3B11355B6984FC8CD)
+
+figure(2)
+
 3.The Vinci Surgical System by Intuitive: A robot assists doctors which allow them to perform many types of complex procedures with more precision. It uses a technology called EndoWrist-flexible wrist that surgeons can bend and twist like human. According to the manufacturer, the da Vinci system is called “da Vinci” in part because Leonardo da Vinci
-invented the first robot. The artist Leonardo also used anatomical acc racy and three-dimensional details to bring his work to life. [7]
+invented the first robot. The artist Leonardo also used anatomical accuracy and three-dimensional details to bring his work to life. [7]
+
+![](https://zdnet3.cbsistatic.com/hub/i/r/2016/04/14/227345c4-5252-427a-97ca-4cfcdbda9556/resize/770xauto/bad3b01b09812fe6250098d56d7ddcab/integrated-table-motion-with-full-system-gb.jpg)
+
+figure(3)
 
 
 4. Bomb disposal machine: It is a machine that detects the bomb and has the ability to dismantle it. Bomb disposal robots have been used to safely disable explosive ordnance. These are drones, much like unnamed vehicles, as they are remotely controlled by a human operator from a far distance.[8]
@@ -26,7 +38,7 @@ invented the first robot. The artist Leonardo also used anatomical acc racy and 
 
 ![](https://www.popsci.com/sites/popsci.com/files/styles/1000_1x_/public/g_rn01_2016_fhr_remote-controlled_robot_inspects_suitcase_bombs_pic2.jpg?itok=PrO3fnmE)
 
-
+figure(4)
 
 
 
@@ -108,11 +120,11 @@ What we observed while talking with other teams is that that all have their own 
 
 ##  Bibliography:
 
-[1]	Performance Metrics and Benchmarks to Advance the State of Robotic Assembly | headquarters in Gaithersburg, MD and facilities in Boulder, CO. Seven laboratories and several e xtramural programs comprise NIST; https:/ /www.nist.gov/programs-projects/performance-metrics-and-benchmarks-advance-state-robo tic-assembly
+[1]	Performance Metrics and Benchmarks to Advance the State of Robotic Assembly | headquarters in Gaithersburg, MD and facilities in Boulder, CO. Seven laboratories and several extramural programs comprise NIST; https:/ /www.nist.gov/programs-projects/performance-metrics-and-benchmarks-advance-state-robotic-assembly
 
 [2]Technology | creative Comm ons Attribution-Sharing License; https://en.wikipedia.org/wiki/Te chnology
 
-[3]History of robots; https://en. wikipedia.org/wiki/History_of_robots#cite_note-RoboticHistory2-16 | Three laws of Robotics; https://en.wikipedia.org/wiki/Thhree_Laws_of_Robotics
+[3]History of robots; https://en. wikipedia.org/wiki/History_of_robots#cite_note-Robotic History2-16 | Three laws of Robotics; https://en.wikipedia.org/wiki/Thhree_Laws_of_Robotics
 
 
 [4] Introduction:	[https://www.roboversity.com/resources/What-is-gesture-based-robots]
