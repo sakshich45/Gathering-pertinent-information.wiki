@@ -1,17 +1,15 @@
-**Introduction:
+## Introduction:
 
-Humans were hunters, gatherers, they used to eat raw meat, scribbled on cave walls. Yes this is how they were, it has taken 80 million years to reach the stage where humans are, today instead of hunters and gatherers they are explorers and pioneers. Today no distance is too large to cover no heights is too high to reach. There has been tremendous advancement in technologies in the 20th and 21st century after industrial revolution. The world is becoming more technologically advance as humans has evolved so much in technology that our life is highly dependent on it. Technology has many effects. It has helped develop more advanced economies (including today's global economy) and has allowed the rise of a leisure class. Humans in the era of robots and intelligence, there are plenty of remarkable achievements. Dealing with, the size of micro and nano objects are varying. The same can be said for robotic arm machine. One of such example of modern technology is gesture based robotics.
+ Humans were hunters, gatherers, they used to eat raw meat, scribbled on cave walls. Yes this is how they were, it has taken 80 million years to reach the stage where humans are, today instead of hunters and gatherers they are explorers and pioneers. Today no distance is too large to cover no heights is too high to reach. There has been tremendous advancement in technologies in the 20th and 21st century after industrial revolution. The world is becoming more technologically advance as humans has evolved so much in technology that our life is highly dependent on it. Technology has many effects. It has helped develop more advanced economies (including today's global economy) and has allowed the rise of a leisure class. Humans in the era of robots and intelligence, there are plenty of remarkable achievements. Dealing with, the size of micro and nano objects are varying. The same can be said for robotic arm machine. One of such example of modern technology is gesture based robotics.
 A gesture controlled robot is a kind of robot which functions depending upon the signals given through hand gestures. Gesture based robots can use different technologies viz. accelerometer based sensing (wired and wireless) or image processing.
-Accelerometric type gesture robots requires an accelerometer (ADXL335) placed onto users hand. ADXL335 gives analog values to different positions of X, Y, Z axis.
+ Accelerometric type gesture robots requires an accelerometer (ADXL335) placed onto users hand. ADXL335 gives analog values to different positions of X, Y, Z axis.
 
-**Benchmarks:
+## Benchmarks:
 
-The history of robots has its origin on the ancient world. The concept of creative machines that can operate autonomously dates back to classical times, but research into the function and potential uses of robots machines did not grow exponentially. The modern concept began to be developed with onset of the industrial revolution, which allowed the use of complex mechanics, and the subsequent introduction of electricity. Electricity made it possible to power compact motors. In 1941 and 1942 Isaac Asimov formulated 3 laws of robotics and in process coined the word, ’robotics’. By late 19th c entury remotely operated vehicles were demonstrated in the form of remotely controlled torpedoes. The first electric autonomous robot was created by William Greg Walter in 1948 and 1949.
-One of the first recorded desi gns of a humanoid robot was made by Leonardo da Vinci in around 1495. By early 20th cent ury, the notion of a humanoid machine was developed, one can envisage human-sized robots with the capacity for near-human thoughts and movements. The first use of modern robot were in factories as industrial robots-simple fixed m achines capable of manufacturing tasks which a llowed production with less need for human assistance. They have rotary joints, which can ra nge from two jointed structures or more. Robots don’t get tired they can work for longer than a human can. Humans for most of their work rely on their hands, but they have a limit they get exhausted and tired. Imagine if the touch of a human hand is clubbed with the consistency po wer and precision of a robot. 
+ The history of robots has its origin on the ancient world. The concept of creative machines that can operate autonomously dates back to classical times, but research into the function and potential uses of robots machines did not grow exponentially. The modern concept began to be developed with onset of the industrial revolution, which allowed the use of complex mechanics, and the subsequent introduction of electricity. Electricity made it possible to power compact motors. In 1941 and 1942 Isaac Asimov formulated 3 laws of robotics and in process coined the word, 'robotics'. By late 19th  century remotely operated vehicles were demonstrated in the form of remotely controlled torpedoes. The first electric autonomous robot was created by William Greg Walter in 1948 and 1949.
+One of the first recorded designs of a humanoid robot was made by Leonardo da Vinci in around 1495. By early 20th century, the notion of a humanoid machine was developed, one can envisage human-sized robots with the capacity for near-human thoughts and movements. The first use of modern robot were in factories as industrial robots-simple fixed machines capable of manufacturing tasks which allowed production with less need for human assistance. They have rotary joints, which can range from two jointed structures or more. Robots don’t get tired they can work for longer than a human can. Humans for most of their work rely on their hands, but they have a limit they get exhausted and tired. Imagine if the touch of a human hand is clubbed with the consistency power and precision of a robot. 
 
-**The existing solutions:
-
-
+## The existing solutions:
 
 
 
@@ -41,9 +39,11 @@ One of the first recorded desi gns of a humanoid robot was made by Leonardo da V
 
 
 
-**Components needed for the design:
 
-1)	Connecting wires
+
+## Components needed for the design:
+
+ 1)	Connecting wires
 
 2)	Microcontroller
 
@@ -65,29 +65,29 @@ One of the first recorded desi gns of a humanoid robot was made by Leonardo da V
 
 
 
-**Expertise in technology:
+## Expertise in technology:
 
-All of us have some idea and se nse about what has to be done. If expertises are present then it will be helpful for the project to achieve the target easily.
+All of us have some idea and sense about what has to be done. If expertise are present then it will be helpful for the project to achieve the target easily.
 
-**The expertise about the technology, components or modules needed for the project:
+## The expertise about the technology, components or modules needed for the project:
 
 People with background in Electronics and Communication Engineering, Mechanical Engineering,Electrical Engineering and Computer Science Engineering will be helpful for the project.
 
-**DISCUSSION WITH OTHER T EAMS
+## DISCUSSION WITH OTHER TEAMS
 
-Yes, we met and discussed with other teams who got the same need statemen t. All of the other teams have different view of thinking and different ideas as compare to pr oject depending upon their need and compatibility of their thinking based on execution of robot. We are mostly concentrating on the proper working, cost, and design of the robot.
+Yes, we met and discussed with other teams who got the same need statement. All of the other teams have different view of thinking and different ideas as compare to project depending upon their need and compatibility of their thinking based on execution of robot. We are mostly concentrating on the proper working, cost, and design of the robot.
 
-**WHAT’S WRONG WITH OT HER TEAMS
+## WHAT’S WRONG WITH OT HER TEAMS
 
-Probably nothing, we can’t tell that the plan execution fails or time of delivering is important factor of success in this project or may be the design of the machine can chan ge after building the prototype and final assem bling test should be succeeded as it is one o f the main test,accuracy is one of the threat in which we all can face problem to execute an d all the parts of the machine should be within the designed dimensions.
+Probably nothing, we can’t tell that the plan execution fails or time of delivering is important factor of success in this project or may be the design of the machine can change after building the prototype and final assembling test should be succeeded as it is one o f the main test,accuracy is one of the threat in which we all can face problem to execute an d all the parts of the machine should be within the designed dimensions.
 
-**WHAT’S GOOD WITH OTHER TEAMS
+## WHAT’S GOOD WITH OTHER TEAMS
 
-What we observed while talki ng with other teams is that that all have th eir own distinct approach i.e. original thinking which is a very good sign. Original thinking leads much better and more diverse solutions.
+What we observed while talking with other teams is that that all have their own distinct approach i.e. original thinking which is a very good sign. Original thinking leads much better and more diverse solutions.
 
-**COST OF OUR PRODUCT WILL BE AROUND:	3500 INR
+## COST OF OUR PRODUCT WILL BE AROUND:	3500 INR
 
-**Factors important to the problem solution:
+## Factors important to the problem solution:
 
 1.	The connection we are making should be safe.
 
@@ -103,9 +103,9 @@ What we observed while talki ng with other teams is that that all have th eir ow
 
 7.	The machine should be light and easily portable.
 
-** Bibliography:
+##  Bibliography:
 
-[1]	Performance Metrics and Benc hmarks to Advance the State of Robotic Assembly | headquarters in Gaithersburg, MD and facilities in Boulder, CO. Seven laboratories and several e xtramural programs comprise NIST; https:/ /www.nist.gov/programs-projects/performance-metrics-and-benchmarks-advance-state-robo tic-assembly
+[1]	Performance Metrics and Benchmarks to Advance the State of Robotic Assembly | headquarters in Gaithersburg, MD and facilities in Boulder, CO. Seven laboratories and several e xtramural programs comprise NIST; https:/ /www.nist.gov/programs-projects/performance-metrics-and-benchmarks-advance-state-robo tic-assembly
 
 [2]Technology | creative Comm ons Attribution-Sharing License; https://en.wikipedia.org/wiki/Te chnology
 
@@ -117,7 +117,8 @@ What we observed while talki ng with other teams is that that all have th eir ow
 
 [5]	
 
-[6]	
+[6]
+	
 [7]	
 
 [8]
