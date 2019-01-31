@@ -35,6 +35,7 @@ invented the first robot. The artist Leonardo also used anatomical acc racy and 
 
 2) KUKA KRC4, one system controls all. Robot, motion, sequence, process, and safety control. It unites all the controls tasks for efficient use of robots in a single, smart system. With passive cooling and without proprietary hardware. And what’s more with its integrated energy management, the KrC4 enables up to 95% savings in energy consumption. [6]
 
+
 3) The da Vinci intended to assist in the control of several endoscopic instruments, including rigid endoscopes, blunt and sharp dissectors, scissors, scalpels, and forces. The system is cleared by the FDA to manipulate tissue by grasping, cutting, dissecting and suturing. It consists of three components the vision system includes cameras, endoscope. The surgeons give command with console and manipulate the robots surgical instruments. [7]
 
 
