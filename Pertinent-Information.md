@@ -57,7 +57,7 @@ figure(4)
 
 ## Components needed for the design:
 
- 1)	Connecting wires
+1)	Connecting wires
 
 2)	Microcontroller
 
@@ -76,7 +76,6 @@ figure(4)
 9)	Arduino
 
 10)     Decoder
-
 
 
 
